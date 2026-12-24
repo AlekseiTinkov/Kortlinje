@@ -6,8 +6,6 @@
 
 <img width="240" height="135" alt="Kortlinje_RU_240_exact" src="https://github.com/user-attachments/assets/cbdea3ed-101d-448c-8cf6-9449496a2ae0" />
 
-*Демонстрационный режим: приветствие, время и бегущая строка с прогнозом погоды на сегодня и завтра.*
-
 ## Возможности
 
 - Отображение времени в 24-часовом формате.
@@ -282,3 +280,4 @@ display.drawTextCentered("Hej!♥");
 
 Самостоятельный любительский проект, не являющийся официальным продуктом или прошивкой IKEA.
 
+<img width="240" height="135" alt="Kortlinje_EN_240_exact" src="https://github.com/user-attachments/assets/5fd4fc33-a233-4198-a38c-53454a29fec2" />
